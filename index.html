@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atelier Skin – Thoughtful Skincare for Your Everyday Ritual</title>
+<meta name="description" content="Atelier Skin offers simple, thoughtful skincare: an aqua gel cleanser, hyaluronic serum and ceramide cream for balance, hydration and a natural-looking glow.">
+<meta name="theme-color" content="#E3F2F5">
+<!-- TODO: replace YOUR-DOMAIN with the real domain (canonical, og:url, og:image, sitemap.xml, robots.txt) -->
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Atelier Skin">
+<meta property="og:title" content="Atelier Skin – Thoughtful Skincare for Your Everyday Ritual">
+<meta property="og:description" content="Simple skincare designed to bring balance, hydration and a natural-looking glow.">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta property="og:image" content="https://YOUR-DOMAIN/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><!-- TODO: placeholder icons, replace with the real logo -->
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/tenor-sans.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="assets/fonts/geist.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/hero-poster.webp" fetchpriority="high">
+<!-- GA4: вставити тег тут -->
+<!-- Meta Pixel: вставити тут -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Atelier Skin","description":"Simple skincare for your everyday ritual."}</script>
+<style>
+:root{--bg:#E3F2F5;--sf:#fff;--tx:#173F4B;--t2:#3F6571;--ac:#347F91;--ln:rgba(23,63,75,.14);--b:#173F4B;--bt:#fff;--gl:rgba(255,255,255,.55);--p1:#E3F2F5;--p2:#B9DCE5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C242C;--sf:#12333D;--tx:#E3F2F5;--t2:#A9C9D1;--ac:#7FBBCB;--ln:rgba(227,242,245,.16);--b:#E3F2F5;--bt:#173F4B;--gl:rgba(12,36,44,.55);--p1:#1B4A58;--p2:#12333D}}
+:root[data-theme="dark"]{--bg:#0C242C;--sf:#12333D;--tx:#E3F2F5;--t2:#A9C9D1;--ac:#7FBBCB;--ln:rgba(227,242,245,.16);--b:#E3F2F5;--bt:#173F4B;--gl:rgba(12,36,44,.55);--p1:#1B4A58;--p2:#12333D}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+body{font:400 16px/1.6 Geist,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.w{max-width:1320px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+h1,h2{font-weight:600;letter-spacing:-.035em;line-height:1}
+h2{font-size:clamp(34px,5vw,64px)}
+h3{font-weight:600;font-size:18px;letter-spacing:-.01em;line-height:1.25}
+p{color:var(--t2)}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--tx);font-weight:500;line-height:1.4}
+section{padding:clamp(72px,10vw,130px) 0}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:18px;height:48px;padding:0 4px 0 24px;border-radius:999px;background:var(--b);color:var(--bt);font:600 12px Geist,sans-serif;letter-spacing:.05em;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .2s,opacity .2s}
+.btn::after{content:"";flex:none;width:39px;height:39px;border-radius:50%;background:rgba(255,255,255,.14);background:color-mix(in srgb,currentColor 16%,transparent);border:1px solid color-mix(in srgb,currentColor 38%,transparent);transition:background .2s}
+.btn::before{content:"";position:absolute;right:15px;top:50%;width:20px;height:10px;margin-top:-5px;background:currentColor;z-index:1;transition:transform .25s;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 12'%3E%3Cpath d='M1 6h21M17 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 12'%3E%3Cpath d='M1 6h21M17 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.btn:hover::before{transform:translateX(3px)}
+.btn:hover{transform:translateY(-2px)}
+.btn.s.o{background:none;color:var(--tx);border-color:var(--ln)}
+.btn.l{background:#E3F2F5;color:#173F4B}
+.btn.s{height:42px;padding:0 14px;font-size:11px;letter-spacing:.07em}
+.btn.s,form .btn{justify-content:center;gap:0}
+.btn.s::before,.btn.s::after,form .btn::before,form .btn::after{display:none}
+form .btn{height:44px;padding:0 24px}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:50;height:64px;margin:12px clamp(12px,3vw,40px) 12px;border-radius:999px;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 28px;background:var(--gl);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);border:1px solid rgba(255,255,255,.5);box-shadow:0 8px 32px rgba(23,63,75,.14)}
+.lg{font-weight:700;letter-spacing:.14em;font-size:15px}
+nav{display:flex;gap:34px;font-size:14px;font-weight:500}
+nav a{opacity:.85}nav a:hover{opacity:1}
+.ic{display:flex;gap:4px}
+.ic a,.mb{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;position:relative;background:none;border:0;color:inherit;cursor:pointer}
+.ic svg,.mb svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.bd{position:absolute;top:3px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--b);color:var(--bt);font-size:10px;font-weight:700;display:grid;place-items:center}
+.bd:empty{display:none}
+.mb{display:none}
+.hero{margin:12px clamp(12px,3vw,40px) 0;border-radius:32px;position:relative;overflow:hidden;color:#E3F2F5;padding:150px clamp(24px,5vw,72px) 64px;min-height:760px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:24px;background:radial-gradient(50% 45% at 78% 28%,rgba(255,255,255,.3),transparent 70%),repeating-radial-gradient(circle at 72% 80%,transparent 0 38px,rgba(227,242,245,.08) 38px 39px),radial-gradient(40% 40% at 12% 90%,#5FA9BC,transparent 70%),linear-gradient(160deg,#173F4B 0%,#347F91 68%,#8EC5D2 100%)}
+.hero h1{font-size:clamp(42px,6.2vw,92px);line-height:.96;letter-spacing:-.045em;margin-bottom:28px}
+.hero p{color:#E3F2F5;opacity:.88;font-size:18px;max-width:440px;margin-bottom:36px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:48px}
+.chip,.tg{background:rgba(255,255,255,.16);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.chip{padding:8px 18px;border-radius:999px;font-size:13px;font-weight:600}
+.hv{width:100%;height:auto;overflow:visible}
+.tg{position:absolute;right:clamp(24px,4vw,56px);bottom:56px;border-radius:20px;padding:14px 18px;font-size:13px;line-height:1.4}
+.tg b{display:block;font-size:15px}
+.hp{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;width:100%;max-width:520px;max-height:640px;justify-self:end;box-shadow:0 30px 70px rgba(5,25,32,.35)}
+.ph img,.hp img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{overflow:hidden}
+.col{position:relative}.mini{position:absolute;right:-24px;bottom:36px;width:40%;aspect-ratio:1;border-radius:24px;border:6px solid var(--bg);box-shadow:0 16px 40px rgba(23,63,75,.22)}.mini img{object-position:50% 25%}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.rc{background:var(--sf);border:1px solid var(--ln);border-radius:24px;padding:28px;display:grid;gap:18px;align-content:start}.rc q{font-size:19px;font-weight:500;line-height:1.45;letter-spacing:-.01em;quotes:none}.rc q::before{content:"“"}.rc q::after{content:"”"}.rc .s{color:var(--ac);letter-spacing:4px;font-size:15px}.who{display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.3}.who i{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#9AD5D3,#347F91);color:#fff;font:600 15px Geist,sans-serif;display:grid;place-items:center;font-style:normal}.who b{display:block;font-size:15px}.who span{color:var(--t2)}
+.hp .tg{right:auto;left:16px;bottom:16px}
+.hr{position:relative;border-radius:32px;overflow:hidden;background:var(--p2);min-height:420px}
+.hr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 50%}
+.pp{position:absolute;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgba(255,255,255,.22);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.55);box-shadow:0 6px 20px rgba(5,25,32,.2)}
+.pp svg{width:18px;height:18px;fill:currentColor}.pp .i2{display:none}.pp.off .i1{display:none}.pp.off .i2{display:block}
+.rp{transform-origin:320px 470px;animation:rp 6s ease-in-out infinite}
+.fl{animation:fl 7s ease-in-out infinite}
+@keyframes rp{50%{transform:scale(1.05);opacity:.6}}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.rp,.fl{animation:none}html{scroll-behavior:auto}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.two .t{display:grid;gap:20px;justify-items:start}
+.vis{aspect-ratio:1;border-radius:32px;display:grid;place-items:center;overflow:hidden;background:repeating-radial-gradient(circle at 50% 120%,transparent 0 40px,rgba(255,255,255,.35) 40px 41px),linear-gradient(160deg,#D5ECF1,#8EC5D2)}
+.dp{width:min(62%,320px);aspect-ratio:1;border-radius:0 50% 50% 50%;transform:rotate(-45deg);background:radial-gradient(circle at 30% 28%,#fff 0,rgba(255,255,255,.25) 14%,transparent 32%),linear-gradient(135deg,#9AD5D3,#347F91 60%,#173F4B);box-shadow:inset -20px -20px 50px rgba(23,63,75,.35),0 30px 60px rgba(23,63,75,.25)}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 28px 28px;display:grid;place-items:center;overflow:hidden;background:repeating-radial-gradient(circle at 50% 100%,transparent 0 36px,rgba(255,255,255,.3) 36px 37px),linear-gradient(180deg,#BFE0E7,#347F91)}
+.arch .dp{width:44%}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:48px}
+.head .t{display:grid;gap:16px;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pc{background:var(--sf);border-radius:24px;padding:12px 12px 16px;display:grid;gap:8px;align-content:start;border:1px solid var(--ln)}
+.pi{overflow:hidden;border-radius:16px;aspect-ratio:1/1.05;display:grid;place-items:center;background:repeating-radial-gradient(circle at 50% 100%,transparent 0 30px,rgba(255,255,255,.35) 30px 31px),linear-gradient(160deg,var(--p1),var(--p2))}
+.pc h3{margin-top:8px;padding:0 6px}.pc p{padding:0 6px;font-size:14px}
+.mt{display:flex;justify-content:space-between;padding:0 6px;font-size:14px;font-weight:600;margin:4px 0}
+.mt span{color:var(--t2);font-weight:500}
+.ac{display:flex;gap:8px;padding:0 6px;flex-wrap:wrap}
+.cta{display:flex;justify-content:center;margin-top:48px}
+.dk{margin:0 clamp(12px,3vw,40px);border-radius:32px;background:#173F4B;color:#E3F2F5;position:relative;overflow:hidden}
+.dk p{color:#B9D6DD}
+.dk::before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-160px;border-radius:50%;background:#347F91;filter:blur(110px);opacity:.6}
+.dk .w{position:relative}
+.ing{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:8px}
+.ing article{border-radius:24px;padding:28px 24px;display:grid;gap:12px;align-content:start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.ing svg{width:30px;height:30px;color:#8EC5D2}
+.ing h3{letter-spacing:.06em;font-size:15px}
+.ing p{font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.st{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/1.05;background:var(--p2);isolation:isolate}
+.st>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:-1}
+.gp{position:absolute;left:14px;right:14px;bottom:14px;min-height:124px;align-content:start;padding:16px 20px 18px;border-radius:22px;display:grid;gap:5px;background:var(--gl);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);border:1px solid rgba(255,255,255,.5);box-shadow:0 8px 32px rgba(23,63,75,.14)}
+.gk{display:flex;align-items:center;gap:8px}
+.gk svg{width:20px;height:20px;color:var(--ac);flex:none}
+.st b{font-size:11.5px;letter-spacing:.12em;color:var(--ac)}
+.st h3{font-size:21px}
+.gp p{font-size:13.5px;line-height:1.45;color:var(--t2)}
+.rv{max-width:820px;margin:0 auto;text-align:center;display:grid;gap:24px;justify-items:center}
+.rv q{font-size:clamp(24px,3.4vw,40px);font-weight:500;letter-spacing:-.02em;line-height:1.25;quotes:none}
+.rv .s{color:var(--ac);letter-spacing:6px;font-size:18px}
+.ft{margin:0 clamp(12px,3vw,40px) 12px;border-radius:32px;background:linear-gradient(170deg,#173F4B 30%,#1F5A69);color:#E3F2F5;position:relative;overflow:hidden;padding:clamp(56px,8vw,100px) 0 0}
+.ft p{color:#B9D6DD}
+.nl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;padding-bottom:72px;border-bottom:1px solid rgba(255,255,255,.16)}
+.nl h2{font-size:clamp(32px,4.4vw,56px)}
+form{display:flex;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+form input{flex:1;min-width:0;background:none;border:0;color:#E3F2F5;font:500 15px Geist,sans-serif;padding:0 20px}
+form input::placeholder{color:#9FC3CC}
+.fp{font-size:12.5px;margin-top:12px}
+.cols{display:grid;grid-template-columns:1.3fr repeat(5,1fr);gap:32px;padding:56px 0 40px;font-size:14px}
+.cols h3{font-size:12px;letter-spacing:.14em;margin-bottom:14px;color:#8EC5D2}
+.cols a{display:block;padding:3px 0;color:#E3F2F5;opacity:.85}.cols a:hover{opacity:1}
+.cp{display:flex;justify-content:space-between;font-size:13px;color:#9FC3CC;padding-bottom:16px;flex-wrap:wrap;gap:8px}
+.wm{font-weight:700;letter-spacing:-.05em;line-height:.8;white-space:nowrap;font-size:clamp(52px,12.4vw,190px);text-align:center;background:linear-gradient(180deg,#E3F2F5 10%,rgba(227,242,245,0) 95%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:8px;padding-bottom:.06em}
+@media(max-width:900px){.hr{aspect-ratio:4/5;min-height:0}.hl{min-height:480px}.hl h1{font-size:clamp(40px,15.5vw,116px)}.hrow{flex-direction:column;align-items:flex-start}.hp{justify-self:center;max-width:440px}.hero,.two,.nl{grid-template-columns:1fr}.hero{padding-top:130px;min-height:0}.tg{display:none}.cols{grid-template-columns:1fr 1fr}.mb{display:grid}
+nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:6px;padding:20px 24px;border-radius:28px;background:var(--gl);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.5);font-size:16px}
+header.open nav{display:flex}.col{max-width:420px;width:calc(100% - 16px)}.mini{right:-12px!important}.rg{grid-template-columns:1fr!important}}
+
+.g,header,.ic a,.mb,.pp,.gp{background:var(--gl)!important;backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);border:1px solid rgba(255,255,255,.7)!important;box-shadow:0 6px 24px rgba(23,63,75,.1)!important}
+.pp{color:var(--tx)}
+:root{--card:#E3F2F5}:root[data-theme=dark]{--card:#12333D}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--card:#12333D}}
+header,.hero2{margin-left:clamp(12px,1.1vw,20px);margin-right:clamp(12px,1.1vw,20px)}
+header{padding:0 2.2% 0 2.9%}.lg,h1 text,.wm{font-family:"Tenor Sans",serif;font-weight:400}.lg{font-size:21px;letter-spacing:0}.wm{letter-spacing:-.02em}
+nav{position:absolute;left:24.9%}
+.hero2{display:grid;grid-template-columns:551fr 572fr;gap:2.2%;align-items:stretch}
+.hl{container-type:inline-size;border-radius:32px;background:var(--card);overflow:hidden}
+.hc{position:relative;aspect-ratio:551/515}.hc>*{position:absolute;margin:0}
+.hc .th{left:6.2cqw;top:3cqw;display:flex}.th img{width:6cqw;height:6cqw;border-radius:50%;object-fit:cover;border:.4cqw solid #fff;margin-left:-1.3cqw}.th img:first-child{margin:0}
+.hc p{line-height:1.3;font-size:2.2cqw;color:var(--t2)}.tl{left:24.5cqw;top:3.3cqw}.ds{left:6.6cqw;top:44.5cqw;width:47cqw}
+.ship{right:6.2cqw;top:4cqw;height:5.6cqw;padding:0 1.5cqw;border-radius:99px;display:flex;align-items:center;gap:2cqw;font-size:2.15cqw}
+.hc svg{fill:none;stroke:currentColor;stroke-width:1.5;width:2.5cqw;height:2.5cqw}
+.hc h1{inset:0;pointer-events:none}.hc h1 svg{width:100%;height:100%;stroke:none}h1 text{font-size:118px;letter-spacing:0;fill:var(--ac)}
+.all{left:64.2cqw;right:6.2cqw;top:28.5cqw;height:9.4cqw;border-radius:99px;background:var(--b);color:var(--bt);display:grid;place-items:center;font-size:2.1cqw;font-weight:500;white-space:nowrap}
+.hpr{left:6.2cqw;bottom:1cqw;width:45.7cqw;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 18%,#000 95%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.ms{left:60.3cqw;right:6.2cqw;top:67cqw;display:flex;gap:2.4cqw}.mc{order:0;flex:1;min-width:0;border-radius:2.4cqw;padding:.7cqw;display:grid;gap:.6cqw;font-size:1.45cqw;line-height:1.2;align-content:start}.mc:nth-child(3){display:none}.mc img{width:100%;aspect-ratio:1.2;object-fit:cover;border-radius:1.8cqw}.mc button{border:0;border-radius:99px;background:var(--b);color:var(--bt);font:500 1.3cqw Geist,sans-serif;padding:.7cqw;cursor:pointer}
+.sl{left:60.3cqw;right:6.2cqw;bottom:1.8cqw;height:5cqw;border-radius:99px;display:flex;align-items:center;gap:1.5cqw;padding:0 1cqw;font-size:1.5cqw}.sl i{flex:1;height:1px;background:currentColor;opacity:.4}.sl button{width:3.8cqw;height:3.8cqw;border-radius:50%;display:grid;place-items:center;color:inherit;cursor:pointer;padding:0}
+#shop{padding:clamp(40px,5vw,72px) clamp(12px,3vw,40px);background:linear-gradient(160deg,var(--card),var(--bg) 50%,var(--card))}
+.grid{max-width:1180px;margin:0 auto;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.pc{padding:0 0 18px;border-radius:26px;gap:4px}.pi{position:relative;aspect-ratio:365/263;border-radius:26px}.pi img{width:100%;height:100%;object-fit:cover}
+.bg{position:absolute;left:22px;top:16px;display:flex;gap:6px}.bg span{font-size:12px;font-weight:500;padding:3px 10px;border-radius:99px;background:#235C69;color:#fff}.bg span.g{color:var(--tx)}
+.pc h3,.pc p,.pr{padding:0 18px}.pc h3{font-weight:500;margin-top:8px}.pc p{font-size:13px;line-height:1.35;min-height:44px}.pr{font-weight:500;margin:6px 0}
+.pc .ac{padding:0 18px;align-items:center;flex-wrap:nowrap}.vw{height:38px;padding:0 17px;border-radius:99px;border:1px solid var(--ln);background:none;color:var(--tx);font:500 12px Geist,sans-serif;display:flex;align-items:center;white-space:nowrap;cursor:pointer}.vw.d{background:var(--b);color:var(--bt)}
+.ht{margin-left:auto;flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:var(--tx);cursor:pointer}.ht svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5}.ht[aria-pressed=true] svg{fill:currentColor}
+@media(max-width:900px){.hero2{grid-template-columns:1fr;gap:12px}nav{left:0}}
+@media(max-width:600px){.hc{aspect-ratio:551/640}.ms,.sl{display:none}.hc p{font-size:3cqw}.ds{width:88cqw;top:58cqw}.ship{top:14cqw;font-size:3cqw}.all{left:52cqw;top:45cqw;font-size:2.7cqw}.hpr{width:70cqw;left:15cqw}.hc h1{top:-3cqw}.pc .vw{padding:0 12px}}
+
+@font-face{font-family:Geist;src:url(assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Tenor Sans";src:url(assets/fonts/tenor-sans.woff2) format("woff2");font-display:swap}
+:root{--bg:#fff}
+header{background:var(--card)!important;box-shadow:none!important;margin-bottom:20px}
+.hero2{gap:20px}.hl{border:0}
+.all{left:67cqw;top:29.5cqw;height:7.6cqw;font-size:1.8cqw}
+.ds{left:6.2cqw}
+.ms{top:61.5cqw}
+.pp{width:44px;height:44px;right:4.4%;bottom:2.8%}
+@media(min-width:901px){
+header,.hero2{width:calc(100% - 32px);max-width:max(900px,calc((100svh - 124px) * 2.231));margin-left:auto;margin-right:auto}
+nav{left:14%;width:31%;justify-content:space-between}}
+@media(max-width:600px){.all{left:52cqw;top:45cqw;height:9cqw;font-size:2.7cqw}}
+
+.hc h1 path{fill:var(--ac)}
+.all{left:64.2cqw;top:28.8cqw;height:9.2cqw;font-size:2.1cqw}
+.ds{top:43.7cqw}
+.bh{max-width:1180px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bh h2{font-size:clamp(28px,3.6vw,46px);font-weight:500}
+.pg{display:flex;align-items:center;gap:12px;width:290px;height:48px;padding:0 6px 0 16px;border-radius:99px;font-size:13px}.pg i{flex:1;height:1px;background:currentColor;opacity:.4}
+.pg button{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:inherit;cursor:pointer;padding:0}.pg svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5}
+@media(max-width:600px){.all{left:52cqw;top:45cqw;height:9cqw;font-size:2.7cqw}.ds{top:58cqw}}
+
+.hc h1 path:first-child{transform:translateY(-14px)}
+.all{top:25.4cqw}.ds{top:41.2cqw}
+@media(max-width:600px){.all{top:41cqw}.ds{top:58cqw}}
+#ld{display:none}
+.intro{overflow:hidden}
+.intro #ld{display:grid;place-items:center;position:fixed;inset:0;z-index:99;background:#fff;color:#173F4B;font:400 clamp(56px,10vw,140px)/1 "Tenor Sans",serif;font-variant-numeric:tabular-nums}
+header,.hl{transition:opacity .8s ease,transform .8s ease}
+.intro header,.intro .hl{opacity:0}.intro .hl{transform:translateX(-32px)}
+
+h1,h2{font-family:"Tenor Sans",serif;font-weight:400}
+#ingredients{padding:clamp(56px,7vw,100px) clamp(16px,4vw,48px)}
+.ib{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:48px}
+.il{display:flex;flex-direction:column;gap:32px;min-width:0}.il h2{font-size:clamp(30px,4vw,54px);line-height:1.08;letter-spacing:-.02em}.il h3{font-weight:400;font-size:21px}
+.cf{display:flex;align-items:center;justify-content:center;gap:1.2%;margin-top:auto;overflow:hidden;padding:12px 0}
+.cf button{flex:none;width:8%;aspect-ratio:4/5;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;background:var(--card);box-shadow:0 8px 20px rgba(23,63,75,.18)}
+.cf img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s}
+.cf [data-o="-2"],.cf [data-o="2"]{width:12%}.cf [data-o="-1"],.cf [data-o="1"]{width:15%}.cf [data-o="0"]{width:25%;border-radius:18px}
+.ir{display:flex;flex-direction:column;gap:12px}.ir>p{font-size:14px;margin-bottom:24px;max-width:320px}
+.it{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:12px 24px;border-radius:34px;font:400 15px/1.4 Geist,sans-serif;color:var(--tx);text-align:left;cursor:pointer}
+.it small{display:none;font-size:12.5px;opacity:.85;margin-top:4px}.it svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5}
+.it[aria-pressed=true]{background:var(--b)!important;color:var(--bt)}.it[aria-pressed=true] small{display:block}
+@media(max-width:900px){.ib{grid-template-columns:1fr}}
+
+#ingredients{--tx:#173F4B;--t2:#3F6571;--b:#1B4A58;--bt:#fff;--gl:rgba(255,255,255,.55);--card:#E3F2F5;color:var(--tx);container-type:inline-size;width:calc(100% - 32px);margin:20px auto;padding:0;border-radius:32px;overflow:hidden;background:#DDF0F4 url(assets/ing-bg.webp) center/cover}
+#ingredients .ib{max-width:none;grid-template-columns:1128fr 622fr;gap:3cqw;padding:5cqw 4.3cqw 5.6cqw 3.6cqw}
+#ingredients .il{gap:3cqw}#ingredients h2{font-size:4.1cqw;line-height:1.1;color:var(--tx)}#ingredients h3{font-size:1.45cqw}
+#ingredients .cf{gap:.6%;padding:0 0 5cqw;overflow:visible}
+#ingredients .cf button{width:8%;aspect-ratio:3/4;border:.25cqw solid rgba(255,255,255,.75);border-radius:.8cqw;-webkit-box-reflect:below 2px linear-gradient(transparent 70%,rgba(255,255,255,.3))}
+#ingredients .cf [data-o="-2"],#ingredients .cf [data-o="2"]{width:12%}#ingredients .cf [data-o="-1"],#ingredients .cf [data-o="1"]{width:14.6%;border-radius:1.1cqw}#ingredients .cf [data-o="0"]{width:27%;aspect-ratio:.95;border-radius:1.6cqw}
+#ingredients .ir{gap:1cqw}#ingredients .ir>p{font-size:max(14px,1.05cqw);line-height:1.6;max-width:none;margin:.8cqw 0 2.4cqw}
+#ingredients .it{min-height:max(62px,4.3cqw);border-radius:99px;padding:14px 2cqw;font-size:max(15px,1.18cqw)}#ingredients .it small{font-size:max(12.5px,.92cqw)}
+#ingredients .it[aria-pressed=true]{min-height:max(96px,6.1cqw)}
+@media(min-width:901px){#ingredients{max-width:max(900px,calc((100svh - 124px) * 2.231))}}
+@media(max-width:900px){#ingredients .ib{grid-template-columns:1fr;gap:28px;padding:32px 18px}#ingredients h2{font-size:8.4cqw}#ingredients h3{font-size:18px}#ingredients .il{gap:20px}#ingredients .cf{padding-bottom:12px}}
+
+#routine{padding:clamp(56px,7vw,100px) clamp(16px,4vw,48px)}.rw{max-width:1240px;margin:0 auto}
+.rh{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap;margin-bottom:40px}.rh h2{font-size:clamp(32px,4.2vw,56px);line-height:1.08}.rh p{max-width:280px;font-size:14px}
+.rs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:start}
+.rt{position:relative}.rt:nth-child(odd){margin-top:112px}
+.num{position:absolute;font:400 clamp(30px,3.2vw,44px)/1 Geist,sans-serif;color:var(--ac);opacity:.4}.rt:nth-child(odd) .num{left:0;bottom:calc(100% + 14px)}.rt:nth-child(even) .num{right:calc(100% + 14px);top:0}
+.rp2{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--card)}.rp2>img{width:100%;height:100%;object-fit:cover;display:block}
+.rp2 .ht{position:absolute;top:12px;right:12px}
+.cap{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;padding:56px 16px 16px;color:#fff;background:linear-gradient(transparent,rgba(23,63,75,.82))}
+.cap h3{grid-column:1/-1;font-weight:500;font-size:15px}.cap b{font-weight:500;font-size:18px}.go{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--tx)}
+.rx{grid-column:4;margin-top:24px;display:grid;gap:14px;justify-items:start}.rx p{font-size:14px}
+@media(max-width:900px){.rs{grid-template-columns:repeat(2,1fr);gap:48px 12px}.rt:nth-child(n){margin-top:0}.rt:nth-child(n) .num{left:0;right:auto;top:auto;bottom:calc(100% + 8px)}.rx{grid-column:1/-1}.cap{padding:40px 10px 10px}.cap h3{font-size:13px}}
+
+.btn,.btn.l,form .btn{justify-content:center;gap:0;height:52px;padding:0 30px;border-radius:99px;font:500 13px Geist,sans-serif;letter-spacing:0;text-transform:uppercase}
+.btn::before,.btn::after{display:none}
+.rp2{cursor:pointer}
+.stp{position:absolute;left:10px;right:10px;bottom:10px;min-height:148px;padding:14px 16px;border-radius:18px;display:grid;gap:4px;align-content:start;color:#173F4B;background:rgba(255,255,255,.66)!important}
+.stp small{font-size:11px;font-weight:600;letter-spacing:.08em;color:#2B6B7C}.stp .stt{font-weight:600;font-size:18px;line-height:1.2}.stp p{font-size:13px;line-height:1.4;color:#2F5561}
+.rp2 .cap,.rp2.on .stp{display:none}.rp2.on .cap{display:grid}
+.add{height:36px;padding:0 16px;border:0;border-radius:99px;background:#fff;color:#173F4B;font:500 12px Geist,sans-serif;white-space:nowrap;cursor:pointer}
+@media(max-width:900px){.rp2{aspect-ratio:3/5}.stp{left:6px;right:6px;bottom:6px;padding:10px}.stp .stt{font-size:14px}.stp p{font-size:11.5px}.stp small{font-size:9.5px}.add{padding:0 10px}}
+
+.rh{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:start}.rh h2{grid-column:1/4}.rh p{max-width:none;margin-top:6px;grid-column:4}
+.rx{grid-column:auto;margin-top:24px;display:block}
+.rx .all{position:static;display:grid;place-items:center;width:180px;height:52px;border-radius:99px;background:var(--b);color:var(--bt);font:500 12.5px Geist,sans-serif;white-space:nowrap;margin:0}
+.stp{left:8px;right:8px;bottom:8px;min-height:0;padding:10px 14px 12px;border-radius:16px;gap:2px}
+.stp small{font-size:9.5px}.stp .stt{font-size:15px}.stp p{font-size:12px;line-height:1.35}
+@media(hover:hover){.rp2:hover .stp,.rp2:focus-within .stp{display:none}.rp2:hover .cap,.rp2:focus-within .cap{display:grid}}
+@media(max-width:900px){.rh{grid-template-columns:1fr}.rh h2,.rh p{grid-column:1}.stp{left:6px;right:6px;bottom:6px;padding:8px 10px}.stp .stt{font-size:13px}.stp p{font-size:11px}.rx{margin-top:16px}}
+
+#story{padding:20px 0;background:none}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:calc(100% - 32px);margin:0 auto}
+@media(min-width:901px){.sg{max-width:max(900px,calc((100svh - 124px) * 2.231))}}
+.sc,.si{container-type:inline-size;border-radius:32px;overflow:hidden;aspect-ratio:1.08}
+.sc{background:#1B4A58;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 9cqw;gap:5cqw}
+.sc h2{font-size:9.5cqw;line-height:1.08;color:#fff;max-width:11ch}.sc p{font-size:max(13px,2.5cqw);line-height:1.65;color:rgba(255,255,255,.82);max-width:none}
+.si{position:relative}.si>img{width:100%;height:100%;object-fit:cover;object-position:80% 50%;display:block}
+.hs{position:absolute;display:flex;align-items:center;transform:translateY(-50%)}.hs.l{transform:translate(-100%,-50%);flex-direction:row-reverse}
+.hs i{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.3);flex:none}
+.hs u{width:5cqw;height:1px;background:#fff;flex:none}
+.hs span{padding:6px 14px;border-radius:99px;font-size:max(11px,2.3cqw);white-space:nowrap;color:#173F4B}
+@media(max-width:900px){.sg{grid-template-columns:1fr}.sc{aspect-ratio:auto;padding:56px 24px}.sc h2{font-size:clamp(34px,10vw,52px)}.si{aspect-ratio:1}}
+
+#story .sc{gap:2cqw}#story .sc h2{margin:0}#story .sc p{max-width:84%}
+#find,#faq{padding:20px 0}
+.fb,.fq{width:calc(100% - 32px);margin:0 auto;max-width:1240px}
+@media(min-width:901px){.fb,.fq{max-width:max(900px,calc((100svh - 124px) * 2.231))}}
+.fb{background:var(--card);border-radius:32px;padding:clamp(28px,4vw,56px);display:grid;gap:clamp(24px,3vw,40px);justify-items:center}
+.fb .all{display:grid;place-items:center;width:200px;height:52px;border-radius:99px;background:var(--b);color:var(--bt);font:500 12.5px Geist,sans-serif;white-space:nowrap}
+.fh{text-align:center;display:grid;gap:10px;justify-items:center}.fh small{font-size:12px;letter-spacing:.12em;color:var(--t2)}.fh h2{font-size:clamp(28px,3.6vw,46px)}.fh p{font-size:15px;color:var(--t2)}
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:100%}
+.nd{display:block;color:var(--tx)}.nd .im{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;margin-bottom:14px}.nd img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.nd:hover img{transform:scale(1.04)}
+.nd h3{font-weight:500;font-size:17px}.nd p{font-size:13px;color:var(--t2)}
+.chip{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:99px;font:500 13px Geist,sans-serif;color:var(--tx);cursor:pointer}.chip[hidden]{display:none}
+.fq{display:grid;gap:clamp(24px,3vw,40px)}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fa{display:grid;gap:10px;align-content:start}
+.qi{background:var(--card);border-radius:34px;color:var(--tx);transition:background .3s,color .3s}
+.qi button{all:unset;box-sizing:border-box;display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;padding:18px 18px 18px 28px;cursor:pointer;font:400 16px/1.35 Geist,sans-serif}
+.qi i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--b);color:#fff;display:grid;place-items:center}.qi svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;transition:transform .3s}
+.qa2{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.qa2 p{overflow:hidden;font-size:13.5px;line-height:1.6;padding:0 28px;margin:0}
+.qi[data-open=true]{background:var(--b);color:#fff}.qi[data-open=true] i{background:#fff;color:var(--b)}.qi[data-open=true] svg{transform:rotate(-90deg)}
+.qi[data-open=true] .qa2{grid-template-rows:1fr}.qi[data-open=true] .qa2 p{padding-bottom:22px;border-top:1px solid rgba(255,255,255,.35);padding-top:14px;margin:0 28px;padding-inline:0}
+.fi{border-radius:32px;overflow:hidden;min-height:340px}.fi img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.fg{grid-template-columns:1fr}.fl{grid-template-columns:1fr}.fi{min-height:300px;order:-1}}
+.pg2{display:flex;align-items:center;gap:12px;width:290px;height:48px;padding:0 6px 0 16px;border-radius:99px;font-size:13px}.pg2 i{flex:1;height:1px;background:currentColor;opacity:.4}
+.pg2 button{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:inherit;cursor:pointer;padding:0}.pg2 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5}
+
+:root{--sp:clamp(28px,3.5vw,48px)}
+#shop,#find,#routine,#story,#faq{padding-top:var(--sp)!important;padding-bottom:var(--sp)!important}
+#ingredients{margin:var(--sp) auto!important}
+.hero2{margin-bottom:var(--sp)}
+#shop{background:var(--bg)!important}
+#shop .pc{background:var(--card)!important;border:1px solid rgba(23,63,75,.1)!important;box-shadow:0 12px 32px rgba(23,63,75,.1)!important}
+#shop .pg,#shop .chip{background:var(--card)!important;box-shadow:none!important}
+.pc .ac{gap:6px;padding:0 14px}.pc .vw{padding:0 11px;font-size:11px;letter-spacing:0}.pc .ht{width:34px;height:34px}
+.fb .pg2{justify-self:start;width:260px;margin-bottom:-12px}
+.nd .stp{min-height:0}.nd .im img{height:100%}
+.sc,.si{aspect-ratio:1.4}
+.fi{position:relative}.fi .stp{left:auto;right:16px;bottom:16px;width:min(250px,72%)}
+@media(max-width:900px){.sc{aspect-ratio:auto}.si{aspect-ratio:1.2}.fb .pg2{width:100%}}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.stp .stt{display:block;color:inherit;margin:0}.fp a{text-decoration:underline;color:inherit}
+:focus-visible{outline:2px solid #2B6B7C;outline-offset:3px}.ft :focus-visible{outline-color:#fff}
+form input{font-size:16px}
+@media(pointer:coarse){.lg,.ship,.hc .all{min-height:44px}.lg{display:inline-flex;align-items:center}.ht,.pg button,.pg2 button{min-width:44px;min-height:44px}.vw,.add,.qa:not(.mc .qa),.it,.nd,.ic a,.mb{min-height:44px}.ic a,.mb{min-width:44px;display:inline-grid;place-items:center}.cols a{display:block;padding:12px 0}.chip{min-height:44px}.qi button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body id="top"><div id="ld" role="status">0%</div>
+<script>if(!location.hash&&!matchMedia('(prefers-reduced-motion:reduce)').matches){history.scrollRestoration='manual';scrollTo(0,0);document.documentElement.classList.add('intro')}</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="bt" viewBox="0 0 100 160"><rect x="26" y="62" width="48" height="92" rx="14" fill="#fff"/><rect x="26" y="62" width="9" height="92" rx="4.5" fill="#D5ECF1"/><rect x="36" y="42" width="28" height="26" rx="5" fill="var(--c,#173F4B)"/><path d="M42 42V28a8 8 0 0116 0v14z" fill="var(--c,#173F4B)"/><rect x="34" y="94" width="32" height="38" rx="4" fill="#E3F2F5"/><rect x="38" y="102" width="18" height="3" rx="1.5" fill="#347F91"/><rect x="38" y="110" width="24" height="2" rx="1" fill="#347F91" opacity=".6"/></symbol>
+<symbol id="jr" viewBox="0 0 100 100"><rect x="10" y="38" width="80" height="56" rx="14" fill="#fff"/><rect x="14" y="20" width="72" height="26" rx="8" fill="var(--c,#173F4B)"/><rect x="28" y="62" width="44" height="3" rx="1.5" fill="#347F91"/><rect x="34" y="72" width="32" height="2" rx="1" fill="#347F91" opacity=".6"/></symbol>
+<symbol id="pm" viewBox="0 0 100 160"><rect x="28" y="58" width="44" height="96" rx="12" fill="#fff"/><rect x="28" y="58" width="8" height="96" rx="4" fill="#D5ECF1"/><rect x="40" y="44" width="20" height="16" rx="3" fill="var(--c,#173F4B)"/><rect x="46" y="22" width="8" height="24" rx="3" fill="var(--c,#173F4B)"/><rect x="46" y="18" width="26" height="9" rx="4.5" fill="var(--c,#173F4B)"/><rect x="36" y="96" width="28" height="34" rx="4" fill="#E3F2F5"/><rect x="40" y="104" width="16" height="3" rx="1.5" fill="#347F91"/></symbol>
+<symbol id="dr" viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 10.5A6 6 0 016 13.5C6 9.2 12 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<header>
+<a class="lg" href="#top">Atelier Skin</a>
+<nav><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#ingredients">Ingredients</a></nav>
+<div class="ic">
+<a href="#" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+<a href="#" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></a>
+<a href="#" aria-label="Shopping Bag"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 016 0"/></svg><span class="bd"></span></a>
+<button class="mb" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+</div></header>
+
+<div class="hero2"><div class="hl"><div class="hc">
+<div class="th"><img width="730" height="526" src="assets/card-cleanser.webp" alt=""><img width="732" height="526" src="assets/card-serum.webp" alt=""><img width="732" height="526" src="assets/card-cream.webp" alt=""></div><p class="tl">simple skincare for<br>your everyday ritual</p>
+<a class="ship g" href="#shop">free shipping over $50 <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<h1><svg viewBox="0 0 551 515" role="img" aria-label="Atelier Skin"><path d="M88.05857142857143 198.75142857142856 98.89285714285714 222.0H109.83999999999999L73.04857142857142 143.0H67.40571428571428L34.0 222.0H39.191428571428574L49.12285714285714 198.75142857142856ZM85.68857142857142 193.67285714285714H51.26714285714286L67.51857142857142 155.64H67.97ZM108.44238095238096 170.0857142857143V165.57142857142858H118.26095238095239V148.19142857142856H127.85380952380953V165.57142857142858H141.5095238095238V170.0857142857143H127.85380952380953V207.55428571428573Q127.85380952380953 208.90857142857143 127.96666666666667 210.65785714285715Q128.0795238095238 212.40714285714284 128.64380952380952 213.93071428571426Q129.20809523809524 215.4542857142857 130.39309523809524 216.47Q131.57809523809524 217.4857142857143 133.72238095238095 217.4857142857143Q136.4309523809524 217.4857142857143 138.23666666666668 215.45428571428573Q140.04238095238094 213.42285714285714 141.17095238095237 211.05285714285714L146.4752380952381 216.47Q140.9452380952381 222.0 133.94809523809525 222.0Q131.01380952380953 222.0 128.19238095238097 220.9842857142857Q125.37095238095239 219.96857142857144 123.1702380952381 217.8807142857143Q120.96952380952382 215.79285714285714 119.61523809523811 212.51999999999998Q118.26095238095239 209.24714285714285 118.26095238095239 204.84571428571428V170.0857142857143ZM198.3461904761905 196.26857142857142V193.89857142857142Q198.3461904761905 186.33714285714285 196.20190476190476 180.80714285714285Q194.05761904761906 175.27714285714285 190.3897619047619 171.66571428571427Q186.72190476190477 168.05428571428573 181.86904761904762 166.24857142857144Q177.01619047619047 164.44285714285715 171.5990476190476 164.44285714285715Q165.84333333333333 164.44285714285715 160.9904761904762 166.41785714285714Q156.13761904761904 168.39285714285714 152.5261904761905 172.17357142857145Q148.91476190476192 175.95428571428573 146.88333333333333 181.315Q144.85190476190476 186.6757142857143 144.85190476190476 193.44714285714286Q144.85190476190476 199.09 146.60119047619048 204.4507142857143Q148.3504761904762 209.81142857142856 151.90547619047618 214.04357142857143Q155.4604761904762 218.2757142857143 160.93404761904762 220.815Q166.40761904761905 223.3542857142857 173.85619047619048 223.3542857142857Q181.07904761904763 223.3542857142857 187.17333333333335 220.815Q193.26761904761906 218.2757142857143 197.78190476190477 213.53571428571428L194.1704761904762 209.9242857142857Q191.8004761904762 211.9557142857143 189.71261904761906 213.64857142857142Q187.6247619047619 215.34142857142857 185.4804761904762 216.47Q183.3361904761905 217.59857142857143 181.02261904761906 218.21928571428572Q178.70904761904762 218.84 175.88761904761904 218.84Q172.72761904761904 218.84 169.17261904761904 217.8807142857143Q165.61761904761906 216.92142857142858 162.5704761904762 214.43857142857144Q159.52333333333334 211.9557142857143 157.49190476190478 207.55428571428573Q155.4604761904762 203.15285714285716 155.4604761904762 196.26857142857142ZM155.4604761904762 191.75428571428571Q155.4604761904762 187.24 156.4197619047619 183.00785714285715Q157.3790476190476 178.7757142857143 159.3540476190476 175.50285714285715Q161.32904761904763 172.23000000000002 164.3761904761905 170.255Q167.42333333333335 168.28 171.5990476190476 168.28Q179.61190476190478 168.28 184.06976190476192 174.54357142857143Q188.52761904761905 180.80714285714285 188.52761904761905 191.75428571428571ZM216.69857142857143 143.0H207.10571428571427V222.0H216.69857142857143ZM232.45523809523806 165.57142857142858V222.0H242.04809523809521V165.57142857142858ZM231.10095238095235 147.74Q231.10095238095235 150.22285714285715 232.90666666666664 152.02857142857144Q234.71238095238093 153.83428571428573 237.19523809523807 153.83428571428573Q239.6780952380952 153.83428571428573 241.4838095238095 152.02857142857144Q243.28952380952379 150.22285714285715 243.28952380952379 147.74Q243.28952380952379 145.25714285714287 241.4838095238095 143.45142857142858Q239.6780952380952 141.6457142857143 237.19523809523807 141.6457142857143Q234.71238095238093 141.6457142857143 232.90666666666664 143.45142857142858Q231.10095238095235 145.25714285714287 231.10095238095235 147.74ZM305.54333333333335 196.26857142857142V193.89857142857142Q305.54333333333335 186.33714285714285 303.3990476190476 180.80714285714285Q301.2547619047619 175.27714285714285 297.58690476190475 171.66571428571427Q293.91904761904766 168.05428571428573 289.0661904761905 166.24857142857144Q284.21333333333337 164.44285714285715 278.7961904761905 164.44285714285715Q273.0404761904762 164.44285714285715 268.1876190476191 166.41785714285714Q263.33476190476193 168.39285714285714 259.72333333333336 172.17357142857145Q256.1119047619048 175.95428571428573 254.0804761904762 181.315Q252.04904761904763 186.6757142857143 252.04904761904763 193.44714285714286Q252.04904761904763 199.09 253.79833333333335 204.4507142857143Q255.54761904761907 209.81142857142856 259.10261904761904 214.04357142857143Q262.65761904761905 218.2757142857143 268.13119047619045 220.815Q273.6047619047619 223.3542857142857 281.05333333333334 223.3542857142857Q288.2761904761905 223.3542857142857 294.3704761904762 220.815Q300.46476190476193 218.2757142857143 304.9790476190476 213.53571428571428L301.3676190476191 209.9242857142857Q298.9976190476191 211.9557142857143 296.9097619047619 213.64857142857142Q294.82190476190476 215.34142857142857 292.67761904761903 216.47Q290.53333333333336 217.59857142857143 288.2197619047619 218.21928571428572Q285.9061904761905 218.84 283.08476190476193 218.84Q279.9247619047619 218.84 276.3697619047619 217.8807142857143Q272.8147619047619 216.92142857142858 269.76761904761906 214.43857142857144Q266.7204761904762 211.9557142857143 264.68904761904764 207.55428571428573Q262.65761904761905 203.15285714285716 262.65761904761905 196.26857142857142ZM262.65761904761905 191.75428571428571Q262.65761904761905 187.24 263.6169047619048 183.00785714285715Q264.5761904761905 178.7757142857143 266.5511904761905 175.50285714285715Q268.5261904761905 172.23000000000002 271.5733333333334 170.255Q274.6204761904762 168.28 278.7961904761905 168.28Q286.80904761904765 168.28 291.2669047619048 174.54357142857143Q295.7247619047619 180.80714285714285 295.7247619047619 191.75428571428571ZM312.04571428571427 165.57142857142858V222.0H321.6385714285714V187.91714285714286Q321.6385714285714 183.29 322.7107142857143 180.07357142857143Q323.78285714285715 176.85714285714286 325.4757142857143 174.8257142857143Q327.16857142857145 172.7942857142857 329.20000000000005 171.89142857142858Q331.2314285714286 170.98857142857145 333.15 170.98857142857145Q335.74571428571426 170.98857142857145 337.94642857142856 172.68142857142857Q340.14714285714285 174.37428571428572 341.16285714285715 175.84142857142857L345.0 168.84428571428572Q343.9842857142857 167.49 342.5735714285714 166.58714285714285Q341.16285714285715 165.68428571428572 339.75214285714287 165.17642857142857Q338.3414285714286 164.66857142857143 337.1564285714286 164.49928571428572Q335.9714285714286 164.33 335.40714285714284 164.33Q330.66714285714284 164.33 327.50714285714287 166.9257142857143Q324.34714285714284 169.52142857142857 322.3157142857143 174.6H321.6385714285714V165.57142857142858Z"/><path d="M326.0 267.0242857142857Q326.22571428571433 271.87714285714287 328.5392857142857 275.82714285714286Q330.85285714285715 279.77714285714285 334.85928571428576 282.54214285714284Q338.8657142857143 285.3071428571429 344.2828571428572 286.8307142857143Q349.70000000000005 288.3542857142857 356.1328571428572 288.3542857142857Q362.67857142857144 288.3542857142857 367.9264285714286 286.7742857142857Q373.1742857142857 285.19428571428574 376.8985714285715 282.26Q380.6228571428572 279.3257142857143 382.6542857142857 275.15Q384.6857142857143 270.9742857142857 384.6857142857143 265.8957142857143Q384.6857142857143 258.8985714285714 381.1871428571429 254.44071428571428Q377.68857142857144 249.98285714285714 372.4407142857143 246.99214285714285Q367.1928571428572 244.00142857142856 361.0421428571429 241.97Q354.8914285714286 239.93857142857144 349.6435714285715 237.68142857142857Q344.3957142857143 235.4242857142857 340.89714285714285 232.49Q337.3985714285715 229.5557142857143 337.3985714285715 224.70285714285714Q337.3985714285715 221.99428571428572 338.5835714285715 219.62428571428572Q339.7685714285715 217.25428571428571 342.0821428571429 215.505Q344.3957142857143 213.7557142857143 347.7814285714286 212.68357142857144Q351.1671428571429 211.61142857142858 355.56857142857143 211.61142857142858Q362.9042857142857 211.61142857142858 368.0392857142857 214.715Q373.1742857142857 217.81857142857143 374.07714285714286 224.47714285714287H381.7514285714286Q381.07428571428574 220.30142857142857 378.70428571428573 216.97214285714287Q376.3342857142857 213.64285714285717 372.72285714285715 211.32928571428573Q369.1114285714286 209.0157142857143 364.54071428571433 207.8307142857143Q359.97 206.6457142857143 355.00428571428574 206.6457142857143Q349.8128571428572 206.6457142857143 345.12928571428574 208.0Q340.4457142857143 209.3542857142857 336.8907142857143 211.95Q333.3357142857143 214.5457142857143 331.24785714285713 218.4957142857143Q329.16 222.4457142857143 329.16 227.52428571428572Q329.16 234.18285714285713 332.5457142857143 238.24571428571429Q335.93142857142857 242.30857142857144 341.06642857142856 245.01714285714286Q346.2014285714286 247.72571428571428 352.1828571428572 249.64428571428573Q358.1642857142857 251.56285714285715 363.2992857142857 253.9892857142857Q368.43428571428575 256.4157142857143 371.82000000000005 259.9142857142857Q375.2057142857143 263.41285714285715 375.2057142857143 269.2814285714286Q375.2057142857143 276.6171428571429 369.845 280.0028571428571Q364.48428571428576 283.3885714285714 355.56857142857143 283.3885714285714Q348.4585714285715 283.3885714285714 344.1700000000001 281.5264285714286Q339.8814285714286 279.6642857142857 337.62428571428575 277.06857142857143Q335.3671428571429 274.47285714285715 334.5771428571429 271.70785714285716Q333.7871428571429 268.9428571428571 333.67428571428576 267.0242857142857ZM402.04333333333335 208.0H392.4504761904762V287.0H402.04333333333335V265.78285714285715L408.5890476190476 259.1242857142857L431.27333333333337 287.0H443.91333333333336L415.5861904761905 252.24L437.1419047619048 230.57142857142858H429.8061904761905L402.04333333333335 258.56ZM447.61523809523806 230.57142857142858V287.0H457.2080952380952V230.57142857142858ZM446.26095238095235 212.74Q446.26095238095235 215.22285714285715 448.0666666666666 217.02857142857144Q449.8723809523809 218.83428571428573 452.35523809523806 218.83428571428573Q454.8380952380952 218.83428571428573 456.6438095238095 217.02857142857144Q458.4495238095238 215.22285714285715 458.4495238095238 212.74Q458.4495238095238 210.25714285714287 456.6438095238095 208.45142857142858Q454.8380952380952 206.6457142857143 452.35523809523806 206.6457142857143Q449.8723809523809 206.6457142857143 448.0666666666666 208.45142857142858Q446.26095238095235 210.25714285714287 446.26095238095235 212.74ZM517.0 287.0V250.43428571428572Q517.0 248.40285714285716 516.6614285714286 244.84785714285715Q516.3228571428571 241.29285714285714 514.4607142857142 237.85071428571428Q512.5985714285714 234.40857142857143 508.5357142857142 231.86928571428572Q504.4728571428571 229.33 497.02428571428567 229.33Q493.75142857142856 229.21714285714285 489.68857142857144 230.62785714285712Q485.62571428571425 232.03857142857143 481.67571428571426 235.98857142857145L479.86999999999995 237.7942857142857H479.4185714285714V230.57142857142858H469.82571428571424V287.0H479.4185714285714V252.12714285714287Q479.4185714285714 247.72571428571428 480.65999999999997 244.56571428571428Q481.90142857142854 241.40571428571428 484.04571428571427 239.26142857142855Q486.19 237.11714285714285 488.955 236.10142857142858Q491.71999999999997 235.0857142857143 494.65428571428566 235.0857142857143Q499.3942857142857 235.0857142857143 501.98999999999995 236.94785714285715Q504.58571428571423 238.81 505.77071428571423 241.29285714285714Q506.95571428571424 243.7757142857143 507.18142857142857 246.25857142857143Q507.40714285714284 248.74142857142857 507.40714285714284 249.87V287.0Z"/></svg></h1>
+<a class="all" href="#shop">SHOP ALL COLLECTION</a>
+<p class="ds">thoughtful skincare designed to bring balance, hydration and a natural-looking glow to your everyday routine.</p>
+<img width="800" height="626" class="hpr" src="assets/hero-products.webp" alt="Atelier Skin cream, cleanser and tube in a water splash">
+<div class="ms"><article class="mc g"><img width="730" height="526" src="assets/card-cleanser.webp" alt="Aqua Gel Cleanser"><b>Aqua Gel Cleanser</b><span>$24</span><button class="qa">ADD TO CART</button></article><article class="mc g"><img width="732" height="526" src="assets/card-serum.webp" alt="Hyaluronic Serum"><b>Hyaluronic Serum</b><span>$38</span><button class="qa">ADD TO CART</button></article><article class="mc g"><img width="732" height="526" src="assets/card-cream.webp" alt="Ceramide Cream"><b>Ceramide Cream</b><span>$42</span><button class="qa">ADD TO CART</button></article></div>
+<div class="sl g"><span class="no">01 / 03</span><i></i><button class="g pv" aria-label="Previous product"><svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button><button class="g nx" aria-label="Next product"><svg viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></svg></button></div>
+</div></div>
+<div class="hr"><video autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.webp" aria-label="A woman gently applying cream to her cheek"><source src="assets/hero-video.mp4" type="video/mp4"></video></div>
+</div>
+
+<section id="shop"><div class="bh"><h2>Global Bestsellers</h2><div class="pg g"><span aria-live="polite">01 / 03</span><i></i><button class="g" data-d="-1" aria-label="Previous product"><svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button><button class="g" data-d="1" aria-label="Next product"><svg viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></svg></button></div></div><div class="grid"><article class="pc g"><div class="pi"><img loading="lazy" decoding="async" width="730" height="526" src="assets/card-cleanser.webp" alt="Aqua Gel Cleanser"><div class="bg"><span>Bestseller</span></div></div><h3>Aqua Gel Cleanser</h3><p>A gentle gel that leaves skin feeling fresh and comfortable.</p><b class="pr">$24</b><div class="ac"><a class="vw" href="#">VIEW PRODUCT</a><button class="vw d qa">ADD TO CART</button><button class="ht g" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.300 12 20 12 20z"/></svg></button></div></article><article class="pc g"><div class="pi"><img loading="lazy" decoding="async" width="732" height="526" src="assets/card-serum.webp" alt="Hyaluronic Serum"><div class="bg"><span>Bestseller</span><span class=g>-50%</span></div></div><h3>Hyaluronic Serum</h3><p>A lightweight serum to help attract and retain moisture.</p><b class="pr">$38</b><div class="ac"><a class="vw" href="#">VIEW PRODUCT</a><button class="vw d qa">ADD TO CART</button><button class="ht g" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.300 12 20 12 20z"/></svg></button></div></article><article class="pc g"><div class="pi"><img loading="lazy" decoding="async" width="732" height="526" src="assets/card-cream.webp" alt="Ceramide Cream"><div class="bg"><span>Bestseller</span></div></div><h3>Ceramide Cream</h3><p>A comforting moisturizer that supports the skin’s natural barrier.</p><b class="pr">$42</b><div class="ac"><a class="vw" href="#">VIEW PRODUCT</a><button class="vw d qa">ADD TO CART</button><button class="ht g" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.300 12 20 12 20z"/></svg></button></div></article></div></section>
+
+<section id="find"><div class="fb"><div class="fh"><small>PERSONALIZED SKINCARE</small><h2>Find your skincare routine</h2><p>Explore essentials based on your skin goals</p></div><div class="pg2 g"><span aria-live="polite">01 / 03</span><i></i><button class="g" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button><button class="g" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></svg></button></div><div class="fg"><a class="nd" href="#shop" data-need="hydration"><div class="im"><img width="640" height="672" src="assets/product-serum.webp" alt="" loading="lazy"><div class="stp g"><p class="stt">Hydration</p><p>For a hydrated feel</p></div></div></a><a class="nd" href="#shop" data-need="barrier"><div class="im"><img width="640" height="672" src="assets/product-cream.webp" alt="" loading="lazy"><div class="stp g"><p class="stt">Skin barrier</p><p>For daily comfort</p></div></div></a><a class="nd" href="#shop" data-need="fresh"><div class="im"><img width="640" height="672" src="assets/product-cleanser.webp" alt="" loading="lazy"><div class="stp g"><p class="stt">Fresh start</p><p>For a clean, fresh feel</p></div></div></a></div><a class="all" data-need="" href="#shop">SHOP ALL COLLECTION</a></div></section>
+<section id="ingredients"><div class="ib"><div class="il"><h2>Rooted in science<br>Created for your skin</h2><h3>Our key ingredients</h3><div class="cf"><button tabindex="-1" aria-hidden="true" data-o="-3"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-niacinamide.webp"></button><button tabindex="-1" aria-hidden="true" data-o="-2"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-ceramides.webp"></button><button tabindex="-1" aria-hidden="true" data-o="-1"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-vitamin-c.webp"></button><button tabindex="-1" aria-hidden="true" data-o="0"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-hyaluronic.webp"></button><button tabindex="-1" aria-hidden="true" data-o="1"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-niacinamide.webp"></button><button tabindex="-1" aria-hidden="true" data-o="2"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-ceramides.webp"></button><button tabindex="-1" aria-hidden="true" data-o="3"><img loading="lazy" decoding="async" width="800" height="600" alt="" src="assets/ing-vitamin-c.webp"></button></div></div><div class="ir"><p>We focus on carefully selected ingredients and balanced formulations to create skincare that fits naturally into your routine.</p><button class="it g" aria-pressed="true"><span>Hyaluronic acid<small>A well-known ingredient used to help attract and retain moisture.</small></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="it g" aria-pressed="false"><span>Niacinamide<small>A versatile ingredient that supports a more even-looking skin tone.</small></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="it g" aria-pressed="false"><span>Ceramides<small>Skin-identical lipids that help support the natural barrier.</small></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="it g" aria-pressed="false"><span>Vitamin C<small>An antioxidant that helps improve the appearance of dullness.</small></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div></section>
+<section id="routine"><div class="rw"><div class="rh"><h2>A daily ritual<br>rooted in water</h2><p>Four simple steps to a thoughtful skincare routine. Essentials designed to cleanse, hydrate and care for your skin.</p></div><div class="rs"><article class="rt"><span class="num">01</span><div class="rp2" tabindex="0" aria-label="Show product"><img width="640" height="672" src="assets/product-cleanser.webp" alt="Aqua Gel Cleanser" loading="lazy"><button class="ht g" aria-label="Add Aqua Gel Cleanser to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.3 12 20 12 20z"/></svg></button><div class="stp g"><small>STEP 01 — CLEANSE</small><p class="stt">Start fresh</p><p>Gently cleanse your skin and prepare it for the next steps.</p></div><div class="cap"><h3>Aqua Gel Cleanser</h3><b>$24</b><button class="qa add">ADD TO CART</button></div></div></article><article class="rt"><span class="num">02</span><div class="rp2" tabindex="0" aria-label="Show product"><img width="640" height="672" src="assets/product-serum.webp" alt="Hyaluronic Serum" loading="lazy"><button class="ht g" aria-label="Add Hyaluronic Serum to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.3 12 20 12 20z"/></svg></button><div class="stp g"><small>STEP 02 — TREAT</small><p class="stt">Targeted care</p><p>Give your skin targeted care with a product selected for your needs.</p></div><div class="cap"><h3>Hyaluronic Serum</h3><b>$38</b><button class="qa add">ADD TO CART</button></div></div></article><article class="rt"><span class="num">03</span><div class="rp2" tabindex="0" aria-label="Show product"><img width="640" height="672" src="assets/product-cream.webp" alt="Ceramide Cream" loading="lazy"><button class="ht g" aria-label="Add Ceramide Cream to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.3 12 20 12 20z"/></svg></button><div class="stp g"><small>STEP 03 — MOISTURIZE</small><p class="stt">Finish with care</p><p>Finish your routine with moisture and care.</p></div><div class="cap"><h3>Ceramide Cream</h3><b>$42</b><button class="qa add">ADD TO CART</button></div></div></article><article class="rt"><span class="num">04</span><div class="rp2" tabindex="0" aria-label="Show product"><img width="640" height="672" src="assets/product-balm.webp" alt="Night Recovery Balm" loading="lazy"><button class="ht g" aria-label="Add Night Recovery Balm to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15.3 12 20 12 20z"/></svg></button><div class="stp g"><small>STEP 04 — RESTORE</small><p class="stt">Rest and renew</p><p>Let a rich balm keep your skin soft and comfortable overnight.</p></div><div class="cap"><h3>Night Recovery Balm</h3><b>$46</b><button class="qa add">ADD TO CART</button></div></div><div class="rx"><a class="all" href="#shop">SHOP ALL COLLECTION</a></div></article></div></div></section>
+<section id="story"><div class="sg"><div class="sc"><h2>Skincare with intention</h2><p>Atelier Skin began with a simple belief: skincare should feel calm, not complicated. We create a small edit of thoughtfully made essentials, so every step of your day feels considered. Our approach is about balance, comfort and a natural-looking glow that is truly yours.</p></div><div class="si"><img width="1344" height="756" src="assets/story-face.webp" srcset="assets/story-face-800.webp 800w, assets/story-face.webp 1344w" sizes="(max-width:900px) 100vw, 50vw" alt="Woman with a serum pipette near her eye" loading="lazy"><div class="hs " style="left:54%;top:77%"><i></i><u></u><span class="g">Simple by design</span></div><div class="hs l" style="left:80%;top:64%"><i></i><u></u><span class="g">Gentle on skin</span></div><div class="hs l" style="left:74%;top:17%"><i></i><u></u><span class="g">Made for every day</span></div></div></div></section>
+
+<section id="faq"><div class="fq"><div class="fh"><h2>Answering what matters to you</h2><p>Everything you may want to know before your first order</p></div><div class="fl"><div class="fa"><div class="qi" data-open="true"><button aria-expanded="true"><span>How long does delivery take?</span><i><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 9v8H9"/></svg></i></button><div class="qa2"><p>Orders are prepared within 1–2 business days. Delivery usually takes 3–7 business days, depending on your location.</p></div></div><div class="qi" data-open="false"><button aria-expanded="false"><span>Is shipping free?</span><i><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 9v8H9"/></svg></i></button><div class="qa2"><p>Yes, shipping is free on orders over $50. For smaller orders, the delivery cost is shown at checkout.</p></div></div><div class="qi" data-open="false"><button aria-expanded="false"><span>Which payment methods do you accept?</span><i><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 9v8H9"/></svg></i></button><div class="qa2"><p>You can pay by major credit and debit cards. Available payment options are shown at checkout.</p></div></div><div class="qi" data-open="false"><button aria-expanded="false"><span>What is your return policy?</span><i><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 9v8H9"/></svg></i></button><div class="qa2"><p>If you are not happy with your order, you can return unopened products within 30 days of delivery for a refund.</p></div></div><div class="qi" data-open="false"><button aria-expanded="false"><span>How do I use the products?</span><i><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 9v8H9"/></svg></i></button><div class="qa2"><p>Follow the routine order: cleanse, treat, then moisturize. Each product page lists directions for morning and evening use.</p></div></div></div><div class="fi"><img width="1344" height="756" src="assets/faq.webp" srcset="assets/faq-800.webp 800w, assets/faq.webp 1344w" sizes="(max-width:900px) 100vw, 50vw" alt="Woman with a fresh, hydrated complexion" loading="lazy"><div class="stp g"><small>DELIVERY</small><p class="stt">Free shipping over $50</p><p>On every order above $50.</p></div></div></div></div></section>
+<footer class="ft" id="contact"><div class="w">
+<div class="nl"><div style="display:grid;gap:14px"><h2>A LITTLE MORE CARE IN YOUR INBOX</h2><p>Get skincare inspiration, product updates and helpful notes from ATELIER SKIN.</p></div>
+<div><form novalidate><label class="sr" for="nl-email">Your email address</label><input id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn l" type="submit">SUBSCRIBE</button></form><p class="fp ok" role="status" aria-live="polite">By subscribing, you agree to receive emails from ATELIER SKIN. See our <a href="privacy.html">Privacy Policy</a>.</p></div></div>
+<!-- TODO: category links point to #shop until real category pages exist; Instagram/Pinterest/header icons/View product still href="#" -->
+<!-- TODO: verify phone, e-mail and opening hours below are real (555 number looks like a placeholder) -->
+<div class="cols">
+<div><div class="lg" style="margin-bottom:12px">ATELIER SKIN</div><p>Simple skincare for your everyday ritual.</p></div>
+<div><h3>SHOP</h3><a href="#shop">All Products</a><a href="#shop">Cleansers</a><a href="#shop">Serums</a><a href="#shop">Moisturizers</a><a href="#shop">Treatments</a></div>
+<div><h3>ABOUT</h3><a href="#story">Our Story</a><a href="#story">Our Philosophy</a><a href="#ingredients">Ingredients</a></div>
+<div><h3>HELP</h3><a href="mailto:hello@atelierskin.com">Contact Us</a><a href="shipping-returns.html">Shipping &amp; Returns</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+<div><h3>CONTACT</h3><a href="mailto:hello@atelierskin.com">hello@atelierskin.com</a><a href="tel:+15550100100">+1 (555) 010-0100</a><span style="display:block;padding:3px 0;opacity:.7">Mon–Fri, 9:00–18:00</span></div>
+<div><h3>FOLLOW US</h3><a href="#">Instagram</a><a href="#">Pinterest</a></div>
+</div>
+<div class="cp"><span>© 2026 ATELIER SKIN. All rights reserved.</span></div>
+</div><div class="wm" aria-hidden="true">ATELIER SKIN</div></footer>
+
+<script>
+document.querySelectorAll('.ht').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
+let k=0;const mc=[...document.querySelectorAll('.mc')],go=d=>{k=(k+d+3)%3;mc.forEach((c,i)=>{const o=(i-k+3)%3;c.style.order=o;c.style.display=o<2?'grid':'none'});document.querySelector('.no').textContent='0'+(k+1)+' / 03'};
+document.querySelector('.pv').onclick=()=>go(-1);document.querySelector('.nx').onclick=()=>go(1);
+const q=s=>document.querySelector(s);let n=0;
+document.querySelectorAll('.qa').forEach(b=>b.onclick=()=>{n++;q('.bd').textContent=n;b.textContent='ADDED ✓';setTimeout(()=>b.textContent=b.closest('.mc,.rt')?'ADD TO CART':'ADD TO CART',1400)});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)q('.hr video').pause();
+q('.mb').onclick=()=>q('header').classList.toggle('open');
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>q('header').classList.remove('open'));
+q('form').onsubmit=async e=>{e.preventDefault();const f=e.target,m=q('.ok');if(f.website.value)return;if(!f.email.checkValidity()){m.textContent='Please enter a valid email address.';f.email.focus();return}
+// TODO: set FORM_ENDPOINT to your newsletter service (Mailchimp, Formspree, etc.). Without it nothing is stored.
+const FORM_ENDPOINT='';try{if(FORM_ENDPOINT){const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:f.email.value})});if(!r.ok)throw 0}
+m.textContent='Thank you, you’re on the list.';f.reset();window.gtag&&gtag('event','generate_lead');window.fbq&&fbq('track','Lead')}catch(_){m.textContent='Something went wrong. Please try again.'}};
+let z=0;const pc=[...document.querySelectorAll('.pc')];
+document.querySelectorAll('.pg button').forEach(b=>b.onclick=()=>{z=(z+ +b.dataset.d+3)%3;pc.forEach((c,i)=>c.style.order=(i-z+3)%3);q('.pg span').textContent='0'+(z+1)+' / 03'});
+</script><script>
+(async()=>{
+const root=document.documentElement;if(!root.classList.contains('intro'))return;
+const ld=document.getElementById('ld'),box=document.querySelector('.hr'),vid=box.querySelector('video');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+try{
+await new Promise(done=>{let s;const step=t=>{s??=t;const p=Math.min((t-s)/800,1);ld.textContent=Math.floor(p*10)*10+'%';p<1?requestAnimationFrame(step):done()};requestAnimationFrame(step)});
+
+const full={position:'fixed',left:'0px',top:'0px',width:root.clientWidth+'px',height:innerHeight+'px',borderRadius:'0px',zIndex:'100',minHeight:'0',aspectRatio:'auto'};
+Object.assign(box.style,full);vid.currentTime=0;vid.play().catch(()=>{});
+await box.animate([{opacity:0},{opacity:1}],{duration:400,easing:'ease'}).finished;
+await wait(600);
+ld.style.display='none';
+root.classList.remove('intro');box.style.cssText='';const r=box.getBoundingClientRect(),radius=getComputedStyle(box).borderRadius;
+Object.assign(box.style,full);
+const move=box.animate([{left:'0px',top:'0px',width:full.width,height:full.height,borderRadius:'0px'},{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px',borderRadius:radius}],{duration:900,easing:'cubic-bezier(.76,0,.24,1)',fill:'forwards'});
+await move.finished;box.style.cssText='';move.cancel();
+}finally{box.style.cssText='';root.classList.remove('intro')}
+})();
+</script><script>
+(()=>{const K=["hyaluronic", "niacinamide", "ceramides", "vitamin-c"],S=[...document.querySelectorAll('.cf button')],T=[...document.querySelectorAll('.it')];let a=0;
+const show=n=>{a=(n+4)%4;T.forEach((t,i)=>t.setAttribute('aria-pressed',i===a));S.forEach(s=>{const m=s.firstChild,src='assets/ing-'+K[(a+ +s.dataset.o+8)%4];m.style.opacity=0;setTimeout(()=>{m.src=src+'.webp';m.style.opacity=1},200)})};
+T.forEach((t,i)=>t.onclick=()=>show(i));S.forEach(s=>s.onclick=()=>show(a+ +s.dataset.o))})();
+</script><script>
+document.querySelectorAll('.rp2').forEach(c=>{c.onclick=e=>{if(!matchMedia('(hover:hover)').matches&&!e.target.closest('button'))c.classList.toggle('on')};c.onkeydown=e=>{if(e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.classList.toggle('on')}}});
+</script><script>
+(()=>{const cards=[...document.querySelectorAll('.pc')];['fresh','hydration','barrier'].forEach((n,i)=>cards[i]&&(cards[i].dataset.need=n));
+const bh=document.querySelector('.bh'),chip=document.createElement('button');chip.className='chip g';chip.hidden=true;bh.insertBefore(chip,bh.querySelector('.pg'));
+const set=(n,t)=>{cards.forEach(c=>c.style.display=!n||c.dataset.need===n?'':'none');chip.hidden=!n;chip.textContent=n?t+'  ✕':''};
+chip.onclick=()=>set('');
+document.querySelectorAll('[data-need]:not(.pc)').forEach(a=>a.addEventListener('click',()=>set(a.dataset.need,a.querySelector('h3')?.textContent)));
+document.querySelectorAll('.qi button').forEach(b=>b.onclick=()=>{const q=b.parentNode,o=q.dataset.open!=='true';document.querySelectorAll('.qi').forEach(x=>{x.dataset.open=x===q&&o;x.firstChild.setAttribute('aria-expanded',x===q&&o)})});})();
+</script><script>
+(()=>{let z=0;const n=[...document.querySelectorAll('.nd')];document.querySelectorAll('.pg2 button').forEach(b=>b.onclick=()=>{z=(z+ +b.dataset.d+3)%3;n.forEach((c,i)=>c.style.order=(i-z+3)%3);document.querySelector('.pg2 span').textContent='0'+(z+1)+' / 03'})})();
+</script></body></html>
